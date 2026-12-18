@@ -1,0 +1,8 @@
+venv
+
+lib64
+lib
+include
+bin
+__pycache__
+*.pyc
